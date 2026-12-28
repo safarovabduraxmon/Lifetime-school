@@ -1,2 +1,51 @@
-{% extends "base.html" %}{% block title %}O‘qituvchilar — LIFETIME{% endblock %}
-{% block content %}<section class="page-hero"><div class="container"><span class="eyebrow">JAMOAMIZ / 03</span><h1>Ta’lim ortida<br><em>insonlar turadi.</em></h1><p>Bizning jamoamiz bilan tanishing.</p></div></section><section class="section"><div class="container people-grid">{% for t in teachers %}<article class="person-card">{% if t.photo %}<img src="{{ t.photo.url }}" alt="{{ t.full_name }}">{% else %}<div class="person-placeholder">L</div>{% endif %}<h3>{{ t.full_name }}</h3><span>{{ t.position }}</span><p>{{ t.bio }}</p></article>{% empty %}<div class="empty-state"><span class="eyebrow">LIFETIME TEAM</span><h2>Jamoa profillari tez orada.</h2><p>O‘qituvchilar haqidagi tasdiqlangan ma’lumotlar admin panel orqali qo‘shiladi.</p></div>{% endfor %}</div></section>{% endblock %}
+
+{% extends "base.html" %}
+
+{% block title %}O‘qituvchilar — LIFETIME{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">JAMOAMIZ / 03</span>
+        <h1>Ta’lim ortida<br><em>insonlar turadi.</em></h1>
+        <p>Bizning jamoamiz bilan tanishing.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container people-grid">
+
+        {% for t in teachers %}
+
+        <article class="person-card">
+
+            {% if t.photo %}
+                <img src="{{ t.photo }}" alt="{{ t.full_name }}">
+            {% else %}
+                <div class="person-placeholder">L</div>
+            {% endif %}
+
+            <h3>{{ t.full_name }}</h3>
+            <span>{{ t.position }}</span>
+            <p>{{ t.bio }}</p>
+
+        </article>
+
+        {% empty %}
+
+        <div class="empty-state">
+            <span class="eyebrow">LIFETIME TEAM</span>
+            <h2>Jamoa profillari tez orada.</h2>
+            <p>
+                O‘qituvchilar haqidagi tasdiqlangan
+                ma’lumotlar admin panel orqali qo‘shiladi.
+            </p>
+        </div>
+
+        {% endfor %}
+
+    </div>
+</section>
+
+{% endblock %}

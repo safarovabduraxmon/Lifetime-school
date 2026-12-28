@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}Kurslar — LIFETIME{% endblock %}
+{% block content %}<section class="page-hero"><div class="container"><span class="eyebrow">TA’LIM DASTURLARI / 02</span><h1>O‘zingizga mos<br><em>yo‘nalishni tanlang.</em></h1><p>Har bir maqsad uchun o‘ziga xos ta’lim yo‘li.</p></div></section>
+<section class="section"><div class="container course-list">
+{% for c in courses %}<article class="course-row"><span class="row-icon">{{ c.icon }}</span><div><span class="eyebrow">{{ c.level|default:"LIFETIME PROGRAM" }}</span><h2>{{ c.title }}</h2><p>{{ c.short_description }}</p>{% if c.description %}<p class="body-copy">{{ c.description }}</p>{% endif %}</div><div class="course-meta"><small>{{ c.duration }}</small><a class="round-link" href="{% url 'contact' %}">↗</a></div></article>
+{% empty %}
+<article class="course-row"><span class="row-icon">✦</span><div><span class="eyebrow">ACADEMIC ENGLISH</span><h2>IELTS Preparation</h2><p>IELTS imtihoniga maqsadli tayyorgarlik.</p></div><a class="round-link" href="{% url 'contact' %}">↗</a></article>
+<article class="course-row"><span class="row-icon">◎</span><div><span class="eyebrow">LANGUAGE PROFICIENCY</span><h2>CEFR</h2><p>CEFR darajalariga tayyorgarlik.</p></div><a class="round-link" href="{% url 'contact' %}">↗</a></article>
+<article class="course-row"><span class="row-icon">✳</span><div><span class="eyebrow">YOUNG LEARNERS</span><h2>Kids English</h2><p>Bolalar uchun ingliz tili mashg‘ulotlari.</p></div><a class="round-link" href="{% url 'contact' %}">↗</a></article>
+{% endfor %}</div></section>{% endblock %}

@@ -1,0 +1,41 @@
+{% load static %}
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}LIFETIME — Ingliz tili markazi{% endblock %}</title>
+  <meta name="description" content="LIFETIME o‘quv markazi — Buxorodagi tizimli ingliz tili ta’limi. IELTS, CEFR va Kids English.">
+  <meta name="theme-color" content="#002b7f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="{% url 'home' %}" aria-label="LIFETIME bosh sahifa">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 100 54"><path d="M50 27C36 8 18 4 9 15c-9 11 2 29 15 29 10 0 17-8 26-17 9-9 16-17 26-17 13 0 24 18 15 29-9 11-27 7-41-12Z" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/><path d="M50 27c9-9 16-17 26-17 13 0 24 18 15 29-9 11-27 7-41-12" fill="none" stroke="#4DA6FF" stroke-width="7" stroke-linecap="round"/><path d="M22 37l-5 6" stroke="#4DA6FF" stroke-width="5" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-type"><strong>LIFETIME</strong><small>ENGLISH SCHOOL</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a href="{% url 'home' %}">Bosh sahifa</a><a href="{% url 'about' %}">Biz haqimizda</a><a href="{% url 'courses' %}">Kurslar</a><a href="{% url 'teachers' %}">O‘qituvchilar</a><a href="{% url 'gallery' %}">Galereya</a><a href="{% url 'contact' %}" class="nav-cta">Bog‘lanish <span>↗</span></a>
+    </nav>
+  </div>
+</header>
+<main>{% block content %}{% endblock %}</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><a class="brand brand-footer" href="{% url 'home' %}"><span class="brand-mark"><svg viewBox="0 0 100 54"><path d="M50 27C36 8 18 4 9 15c-9 11 2 29 15 29 10 0 17-8 26-17 9-9 16-17 26-17 13 0 24 18 15 29-9 11-27 7-41-12Z" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M50 27c9-9 16-17 26-17 13 0 24 18 15 29-9 11-27 7-41-12" fill="none" stroke="#4DA6FF" stroke-width="7" stroke-linecap="round"/></svg></span><span class="brand-type"><strong>LIFETIME</strong><small>ENGLISH SCHOOL</small></span></a><p class="footer-note">Every great score begins with us.</p></div>
+    <div><h4>Sahifalar</h4><a href="{% url 'about' %}">Biz haqimizda</a><a href="{% url 'courses' %}">Kurslar</a><a href="{% url 'teachers' %}">O‘qituvchilar</a></div>
+    <div><h4>Aloqa</h4><a href="tel:{{ phone_link }}">{{ phone_display }}</a><a href="https://www.instagram.com/lifetime_english/" target="_blank" rel="noopener">Instagram ↗</a><a href="{% url 'contact' %}">Ariza qoldirish</a></div>
+  </div>
+  <div class="container footer-bottom"><span>© {% now "Y" %} LIFETIME o‘quv markazi</span><span>Buxoro, O‘zbekiston</span></div>
+</footer>
+<script src="{% static 'js/main.js' %}"></script>
+{% block extra_js %}{% endblock %}
+</body></html>

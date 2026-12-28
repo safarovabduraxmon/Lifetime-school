@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}LIFETIME — Buxorodagi tizimli ingliz tili markazi{% endblock %}
+{% block content %}
+<section class="hero">
+ <div class="container hero-grid">
+  <div class="hero-copy">
+   <div class="eyebrow"><span class="pulse"></span> BUXORODAGI TIZIMLI TA'LIM</div>
+   <h1>Kelajagingizga<br><em>ingliz tilida</em> yo‘l oching.</h1>
+   <p class="hero-lead">IELTS, CEFR va Kids English yo‘nalishlarida maqsadingiz sari ishonch bilan qadam qo‘ying.</p>
+   <div class="hero-actions"><a class="btn btn-primary" href="{% url 'contact' %}">Kursga yozilish <span>↗</span></a><a class="text-link" href="{% url 'courses' %}">Kurslarni ko‘rish <span>→</span></a></div>
+   <div class="hero-proof"><div class="proof-avatars"><i>L</i><i>E</i><i>S</i></div><span><b>1500+</b> muvaffaqiyatli o‘quvchilar</span></div>
+  </div>
+  <div class="hero-visual">
+   <div class="visual-glow"></div><div class="hero-photo"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1100&q=85" alt="Birgalikda ta’lim olayotgan talabalar"></div>
+   <div class="floating-card score-card"><span class="mini-icon">✦</span><div><b>Learn with purpose</b><small>Har bir dars — maqsad sari</small></div></div>
+   <div class="floating-card badge-card"><strong>1500<span>+</span></strong><small>O‘quvchi</small></div>
+   <div class="visual-caption"><span>01 / 03</span><span>YOUR NEXT CHAPTER STARTS HERE</span></div>
+  </div>
+ </div>
+ <div class="container hero-bottom"><span>IELTS PREPARATION</span><span>CEFR PROGRAM</span><span>KIDS ENGLISH</span><span class="bottom-arrow">↓</span></div>
+</section>
+<section class="section stats-section"><div class="container stats-grid"><div><span class="eyebrow">NATIJAGA YO‘NALTIRILGAN TA'LIM</span><h2>Har bir katta natija<br><em>to‘g‘ri boshlanishdan.</em></h2></div><div class="stat"><strong>1500<span>+</span></strong><small>Muvaffaqiyatli o‘quvchilar</small></div><div class="stat"><strong>3</strong><small>Asosiy ta’lim yo‘nalishi</small></div><div class="stat"><strong>1</strong><small>Maqsad — sizning rivojingiz</small></div></div></section>
+<section class="section courses-section"><div class="container"><div class="section-heading"><div><span class="eyebrow">BIZNING YO‘NALISHLAR</span><h2>Maqsadingizga mos <em>kursni tanlang.</em></h2></div><a class="text-link" href="{% url 'courses' %}">Barcha kurslar <span>→</span></a></div>
+ <div class="course-grid">
+  <article class="course-card course-dark"><div class="course-top"><span class="course-number">01 / IELTS</span><span class="course-symbol">↗</span></div><div><span class="course-tag">ACADEMIC ENGLISH</span><h3>IELTS<br>Preparation</h3><p>Imtihon strategiyalari va til ko‘nikmalarini tizimli rivojlantirish.</p><a href="{% url 'contact' %}" class="card-link">Batafsil ma’lumot <span>→</span></a></div></article>
+  <article class="course-card course-blue"><div class="course-top"><span class="course-number">02 / CEFR</span><span class="course-symbol">↗</span></div><div><span class="course-tag">LANGUAGE PROFICIENCY</span><h3>CEFR<br>Preparation</h3><p>Til darajangizni aniqlang va keyingi bosqichga tayyorlaning.</p><a href="{% url 'contact' %}" class="card-link">Batafsil ma’lumot <span>→</span></a></div></article>
+  <article class="course-card course-light"><div class="course-top"><span class="course-number">03 / KIDS</span><span class="course-symbol">↗</span></div><div><span class="course-tag">YOUNG LEARNERS</span><h3>Kids<br>English</h3><p>Bolalar uchun qiziqarli va yoshiga mos ingliz tili mashg‘ulotlari.</p><a href="{% url 'contact' %}" class="card-link">Batafsil ma’lumot <span>→</span></a></div></article>
+ </div></div></section>
+<section class="statement"><div class="container statement-inner"><span class="eyebrow">THE LIFETIME APPROACH</span><h2>Every great score<br>begins <em>with us.</em></h2><a class="btn btn-white" href="{% url 'contact' %}">Biz bilan boshlang <span>↗</span></a></div></section>
+<section class="section about-preview"><div class="container about-grid"><div class="about-image"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=85" onerror="this.src='https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=85'" alt="O‘quv jarayoni"></div><div><span class="eyebrow">LIFETIME HAQIDA</span><h2>Ta’limda tizim,<br>natijada <em>ishonch.</em></h2><p class="body-copy">LIFETIME — ingliz tilini o‘rganish jarayonini aniq maqsad, izchil yondashuv va muntazam rivojlanish bilan bog‘laydigan o‘quv markazi.</p><a class="btn btn-outline" href="{% url 'about' %}">Markaz haqida <span>→</span></a></div></div></section>
+<section class="section contact-strip"><div class="container strip-inner"><div><span class="eyebrow">BIRINCHI QADAMNI BUGUN QO‘YING</span><h2>Ingliz tilidagi yo‘lingiz<br><em>shu yerdan boshlanadi.</em></h2></div><a class="btn btn-primary" href="{% url 'contact' %}">Ariza qoldirish <span>↗</span></a></div></section>
+{% endblock %}
